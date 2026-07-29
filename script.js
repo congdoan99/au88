@@ -367,12 +367,6 @@ loginCancel.onclick=function(){
 }
 
 
-
-
-
-// xử lý đăng nhập
-
-
 // xử lý đăng nhập
 
 
