@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AU88 - Landing Page</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<!-- POPUP THÀNH CÔNG -->
+
+<div id="successModal" class="success-modal">
+
+    <div class="success-card">
+
+        <div class="success-check">
+            ✓
+        </div>
+
+        <h2 id="successTitle">
+Đăng ký thành công
+</h2>
+
+        <p>Đang chuyển đến AU88...</p>
+
+        <div class="loading-bar">
+
+            <div class="loading-progress"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- HEADER -->
+
+<header>
+
+<div class="container">
+
+
+<div class="logo">
+
+<img src="img/logo.png" alt="AU88">
+
+</div>
+
+
+
+<nav>
+
+<ul>
+
+<li><a class="active" href="#">Trang chủ</a></li>
+
+<li><a href="#">Thể thao</a></li>
+
+<li><a href="#">Esports</a></li>
+
+<li><a href="#">Casino</a></li>
+
+<li><a href="#">Game bài</a></li>
+
+<li><a href="#">Nổ hũ</a></li>
+
+<li><a href="#">Bắn cá</a></li>
+
+<li><a href="#">Xổ số</a></li>
+
+<li><a href="#">Ứng dụng</a></li>
+
+<li><a href="#">Hỗ trợ</a></li>
+
+
+</ul>
+
+</nav>
+
+
+
+<div class="login">
+
+
+<a href="#" class="register-btn">
+ĐĂNG KÝ
+</a>
+
+
+<a href="#" class="login-btn">
+    ĐĂNG NHẬP
+</a>
+
+
+</div>
+
+
+</div>
+
+</header>
+
+
+
+
+<!-- BANNER -->
+
+
+<section class="banner">
+
+
+<div class="slider">
+
+
+<img class="slide active" src="img/banner1.jpg">
+
+
+<img class="slide" src="img/banner2.jpg">
+
+
+<img class="slide" src="img/banner3.jpg">
+
+
+
+<button class="prev">
+&#10094;
+</button>
+
+
+<button class="next">
+&#10095;
+</button>
+
+
+
+<div class="dots">
+
+<span class="dot active"></span>
+
+<span class="dot"></span>
+
+<span class="dot"></span>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- TITLE -->
+
+
+<section class="page-title">
+
+
+<h1>
+
+AU88 🎖️ Trang Chủ AU88 Chính Thức 2026, Nhà Cái Uy Tín
+
+</h1>
+
+
+</section>
+
+
+
+
+
+<!-- GAME MENU -->
+
+
+<section class="game-menu">
+
+
+<div class="game-card">
+<img src="img/sport.png">
+</div>
+
+
+<div class="game-card">
+<img src="img/fish.png">
+</div>
+
+
+<div class="game-card">
+<img src="img/casino.png">
+</div>
+
+
+<div class="game-card">
+<img src="img/slot.png">
+</div>
+
+
+<div class="game-card">
+<img src="img/lottery.png">
+</div>
+
+
+<div class="game-card">
+<img src="img/cock.png">
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- CONTENT -->
+
+
+<section class="content-box">
+
+
+<h2>
+Giới thiệu AU88
+</h2>
+
+
+<p>
+
+AU88 là nền tảng giải trí trực tuyến với giao diện hiện đại,
+hệ thống ổn định và nhiều sản phẩm hấp dẫn.
+
+</p>
+
+
+
+<p>
+
+Tại AU88 hội viên có thể trải nghiệm thể thao,
+casino live, game bài, slot game, bắn cá và nhiều trò chơi khác.
+
+</p>
+
+
+
+<p>
+
+AU88 liên tục cập nhật chương trình ưu đãi dành cho thành viên mới.
+
+</p>
+
+
+
+<div class="cta-box">
+
+👉 Trải nghiệm ngay tại
+
+<a href="https://www.au888.beer/home/" target="_blank">
+
+AU88.COM
+
+</a>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- POPUP ĐĂNG KÝ -->
+
+
+<div id="registerModal" class="modal">
+
+
+<div class="modal-content">
+
+
+<span class="close">
+&times;
+</span>
+
+
+
+<h2>
+ĐĂNG KÝ VỚI AU88
+</h2>
+
+
+
+<form id="registerForm">
+
+
+<label>
+Tên đăng nhập
+</label>
+
+
+<input id="username" type="text" placeholder="Nhập tên đăng nhập">
+
+
+
+<label>
+Mật khẩu
+</label>
+
+
+<input id="password" type="password" placeholder="Nhập mật khẩu">
+
+
+
+<label>
+Xác nhận mật khẩu
+</label>
+
+
+<input id="confirmPassword" type="password" placeholder="Nhập lại mật khẩu">
+
+
+
+<label>
+Họ và tên
+</label>
+
+
+<input id="fullname" type="text" placeholder="Tên thật">
+
+
+
+<label>
+Số điện thoại
+</label>
+
+
+<input id="phone" type="tel" placeholder="Số điện thoại">
+
+
+
+
+<div class="agree">
+
+
+<input type="checkbox" id="agree">
+
+
+<label for="agree">
+
+Tôi đủ 18 tuổi và đồng ý điều khoản
+
+</label>
+
+
+</div>
+
+
+
+
+
+<div class="popup-buttons">
+
+
+<button type="button" class="cancel-btn">
+
+HỦY
+
+</button>
+
+
+
+<button type="submit" class="submit-btn">
+
+ĐĂNG KÝ
+
+</button>
+
+
+
+</div>
+
+
+
+</form>
+
+
+</div>
+
+
+</div>
+
+<!-- POPUP ĐĂNG NHẬP -->
+
+<div id="loginModal" class="modal">
+
+<div class="modal-content">
+
+
+<span class="login-close">
+&times;
+</span>
+
+
+<h2>
+ĐĂNG NHẬP AU88
+</h2>
+
+
+<form id="loginForm">
+
+
+<label>
+Tên đăng nhập
+</label>
+
+
+<input 
+type="text"
+id="loginUsername"
+placeholder="Nhập tên đăng nhập">
+
+
+
+<label>
+Mật khẩu
+</label>
+
+
+<input 
+type="password"
+id="loginPassword"
+placeholder="Nhập mật khẩu">
+
+<label>
+Số điện thoại
+</label>
+
+
+<input 
+type="tel"
+id="loginPhone"
+placeholder="Nhập số điện thoại">
+
+<div class="popup-buttons">
+
+
+<button type="button" class="login-cancel">
+
+HỦY
+
+</button>
+
+
+<button type="submit" class="submit-btn">
+
+ĐĂNG NHẬP
+
+</button>
+
+
+</div>
+
+
+</form>
+
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
